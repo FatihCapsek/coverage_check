@@ -1,7 +1,7 @@
 package com.example.coverage_check.policy.controller;
 
 import com.example.coverage_check.coverage.CoverageDecision;
-import com.example.coverage_check.coverage.CoverageService;
+import com.example.coverage_check.coverage.service.CoverageService;
 import com.example.coverage_check.policy.DTO.PolicyResponse;
 import com.example.coverage_check.policy.entity.Policy;
 import com.example.coverage_check.policy.service.PolicyService;

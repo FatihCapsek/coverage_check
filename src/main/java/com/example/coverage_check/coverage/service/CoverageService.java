@@ -1,6 +1,7 @@
-package com.example.coverage_check.coverage;
+package com.example.coverage_check.coverage.service;
 
-import com.example.coverage_check.policy.entity.Member;
+import com.example.coverage_check.coverage.CoverageDecision;
+import com.example.coverage_check.coverage.RejectionReason;
 import com.example.coverage_check.policy.entity.Policy;
 import com.example.coverage_check.policy.repository.ClaimRepository;
 import org.springframework.stereotype.Service;
@@ -8,7 +9,6 @@ import org.springframework.stereotype.Service;
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 import java.time.LocalDate;
-import java.util.Objects;
 
 @Service
 public class CoverageService {
