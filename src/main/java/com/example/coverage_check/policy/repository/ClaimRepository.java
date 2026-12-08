@@ -1,5 +1,7 @@
 package com.example.coverage_check.policy.repository;
 
+import com.example.coverage_check.policy.entity.Claim;
+import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 

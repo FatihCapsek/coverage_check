@@ -1,5 +1,6 @@
 package com.example.coverage_check.policy.entity;
 
+import com.example.coverage_check.policy.DTO.PolicyStatus;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
