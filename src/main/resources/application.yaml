@@ -1,3 +1,5 @@
 spring:
   application:
     name: coverage_check
+  jpa:
+    defer-datasource-initialization: true
