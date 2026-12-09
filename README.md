@@ -2,14 +2,6 @@
 
 Bir poliçe için "bu işlem karşılanır mı, ne kadarını sigorta öder" sorusuna cevap veren küçük bir Spring Boot servisi. 
 
-## Kurallar
-
-1. Poliçe o tarihte aktif olmalı.
-2. Aynı yıl içinde ödenen tutarlar yıllık limitten düşülür, limit dolduysa işlem reddedilir.
-3. Sigorta tutarın `(1 - katılım payı)` kadarını öder, kalan limiti aşarsa kalan limitle sınırlanır. Gerisini üye öder.
-
-Red sebepleri: `POLICY_NOT_ACTIVE`, `LIMIT_EXCEEDED`.
-
 ## Çalıştırma
 
 ```bash
